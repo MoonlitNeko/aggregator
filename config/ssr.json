@@ -1,0 +1,97 @@
+{
+    "sites": [
+        {
+            "name": "gfpcom-ssr",
+            "enable": true,
+            "subscribe": "https://raw.githubusercontent.com/wiki/gfpcom/free-proxy-list/lists/ssr.txt",
+            "push_to": [
+                "ssr"
+            ],
+            "ignore_default_exclude": false,
+            "check_alive": true,
+            "max_rate": 10.0,
+            "count": 1
+        },
+        {
+            "name": "mahdibland-ssr",
+            "enable": true,
+            "subscribe": "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/splitted/ssr.txt",
+            "push_to": [
+                "ssr"
+            ],
+            "ignore_default_exclude": false,
+            "check_alive": true,
+            "max_rate": 10.0,
+            "count": 1
+        },
+        {
+            "name": "v2ray-collector-ssr",
+            "enable": true,
+            "subscribe": "https://raw.githubusercontent.com/MohammadBahemmat/V2ray-Collector/main/servers/ssr_servers.txt",
+            "push_to": [
+                "ssr"
+            ],
+            "ignore_default_exclude": false,
+            "check_alive": true,
+            "max_rate": 10.0,
+            "count": 1
+        },
+        {
+            "name": "subcrawler-ssr",
+            "enable": true,
+            "subscribe": "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/ssr",
+            "push_to": [
+                "ssr"
+            ],
+            "ignore_default_exclude": false,
+            "check_alive": true,
+            "max_rate": 10.0,
+            "count": 1
+        },
+        {
+            "name": "voken100g-recent",
+            "enable": true,
+            "subscribe": "https://raw.githubusercontent.com/asgharkapk/Sub-Config-Extractor/main/output_configs/mixed/voken100g/_recent.yaml",
+            "push_to": [
+                "ssr"
+            ],
+            "ignore_default_exclude": false,
+            "check_alive": true,
+            "max_rate": 10.0,
+            "count": 1
+        }
+    ],
+    "groups": {
+        "ssr": {
+            "emoji": true,
+            "list_only": true,
+            "targets": {
+                "ssr": "ssr-base64",
+                "clashr": "ssr-clash"
+            },
+            "regularize": {
+                "enable": false,
+                "locate": false,
+                "residential": false,
+                "digits": 2
+            }
+        }
+    },
+    "storage": {
+        "engine": "local",
+        "items": {
+            "ssr-base64": {
+                "folder_id": "output",
+                "file_id": "ssr.txt"
+            },
+            "ssr-clash": {
+                "folder_id": "output",
+                "file_id": "ssr-clash.yaml"
+            }
+        }
+    },
+    "delay": 8000,
+    "crawl": {
+        "enable": false
+    }
+}
